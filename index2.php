@@ -8,7 +8,7 @@
 </head>
 <body>
     <div class="container mt-5">
-        <h2>Nadra-e-Portal</h2>
+        <h2>Nadra-E-Portal</h2>
         <form action="verify.php" method="POST" class="mb-5">
             <div class="mt-3">
                 <label class="form-label"  for="full-name">full name</label>
